@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState } from 'react';
 import { useMutation, gql } from '@apollo/client';
 import { GET_BOOKS } from './BookList';
 import { Book } from './types';
